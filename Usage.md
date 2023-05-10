@@ -21,7 +21,7 @@
 
 5- all the required dependencies are added to **requirements.txt**, to install them run:
  
-     pip install -r requirements.txt
+     pip install -r HireWorks/requirements.txt
 
 6- at this moment you need to have the database called **_HireWorks_** which was assumed to be **MYSQL** database running on the localhost on port 3306, if you whish to change these settings navigate the **settings.py **file and change the **DATABASES**  settings.
 
