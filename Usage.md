@@ -29,9 +29,11 @@
 
 7- to ensure that you've a fully functional project runt the following command to create the database tables:
  
-     python manage.py migrate
+     python manage.py makemigrations HireWorks 
 
-     python manage.py migrate HireWorks
+     python manage.py migrate HireWorks --database=HireWorks
+
+     python manage.py migrate
 
 8- Finally you can run the project using this command:
  
