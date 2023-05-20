@@ -1,7 +1,7 @@
 By utilizing Postman to test the Job Board API, we ensure smooth functionality and verify its reliability. Using Postman's user-friendly interface, we have developed and executed a comprehensive set of test cases to validate the capabilities of our job board platform API. The test cases are as follows:
 
 1. Job Listing API Test Case: To verify the functionality and performance of the Job Listing API. It displays all job listings.
-![Job Lists.png](PostmanTestcases/Job Lists.png)
+![](https://github.com/ShahdLubb/HireWorks/blob/main/PostmanTestcases/Submit%20Application.png)
 
 2. Job Search API Test Case: To verify the functionality and performance of the Job Search API by applying various filters to filter job listings as follows:
         * Location-Based Job Search: It filters the job lists by location.
