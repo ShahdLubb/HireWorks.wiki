@@ -4,8 +4,8 @@ By utilizing Postman to test the Job Board API, we ensure smooth functionality a
    ![Job Lists API Test Case](https://github.com/ShahdLubb/HireWorks/blob/main/PostmanTestcases/Job%20Lists.png)
 
 2. Job Search API Test Cases: To verify the functionality and performance of the Job Search API by applying various filters to filter job listings as follows:
-* Location-Based Job Search: It filters the job lists by location.
-![Location-Based Job Search](https://github.com/ShahdLubb/HireWorks/blob/main/PostmanTestcases/Job%20Search%20by%20Location.png)
+   * Location-Based Job Search: It filters the job lists by location.
+     ![Location-Based Job Search](https://github.com/ShahdLubb/HireWorks/blob/main/PostmanTestcases/Job%20Search%20by%20Location.png)
 
         * Title-Based Job Search: It filters the job lists by title.
           ![Title-Based Job Search](https://github.com/ShahdLubb/HireWorks/blob/main/PostmanTestcases/Job%20Search%20by%20Title.png)
