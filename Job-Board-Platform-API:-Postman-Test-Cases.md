@@ -22,7 +22,7 @@ By utilizing Postman to test the Job Board API, we ensure smooth functionality a
 
 
    * Salary Range-Based Job Search: It retrieves jobs within the specified salary range, where the first number represents the minimum salary and 
-     the second number represents the maximum salary.
+                                    the second number represents the maximum salary.
 
      ![Salary Range-Based Job Search](https://github.com/ShahdLubb/HireWorks/blob/main/PostmanTestcases/Job%20Search%20by%20Salary%20Range.png)
 
