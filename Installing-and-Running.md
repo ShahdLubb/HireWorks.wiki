@@ -25,7 +25,7 @@
 
      pip install -r requirments.txt
 
-6- at this moment you need to have the database called **_HireWorks_** which was assumed to be **MYSQL** database running on the localhost on port 3306, if you whish to change these settings navigate the **settings.py **file and change the **DATABASES**  settings.
+6- at this moment you need to have the database called **_HireWorks_** which was assumed to be **MYSQL** database running on the localhost on port 3306, if you whish to change these settings navigate the **settings.py ** file and change the **DATABASES**  settings.
 
 7- to ensure that you've a fully functional project run the following command to create the database tables:
  
