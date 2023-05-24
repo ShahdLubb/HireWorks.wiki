@@ -1,4 +1,4 @@
-### APIs
+Job Board Platform APIs
 The project consists of several APIs that collectively form the Job Board Platform. These APIs include a Job Listings API, which allows employers to post job listings with details such as title, description, requirements, and salary range. A Job Search API enables job seekers to search for jobs based on filters like job title, location, and salary range, as well as save job searches for future reference. An Application Submission API enables job seekers to apply for jobs by submitting their resumes and cover letters, with employers being able to view and manage job applications through the platform. Additionally, the platform integrates with external APIs to provide additional functionality, enhancing the overall user experience and expanding the capabilities of the Job Board Platform.
   
   
