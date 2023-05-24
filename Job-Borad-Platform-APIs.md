@@ -6,6 +6,9 @@ The project consists of several APIs that collectively form the Job Board Platfo
   
   | URI  | Method | Description |
 | ------------- | ------------- | ------------- |
+| (http://127.0.0.1:8000/jobs/)  | GET  | query all the job listings <topic>, returns JSON object representing job listings information.  |
+| (http://127.0.0.1:8000/jobs/location/New%20York)  | GET  | query all the job listings where the location is NewYork |
+| (http://127.0.0.1:8000/jobs/)  | GET  | query all the job listing <topic>, returns JSON object represinting job listings information.  |
 | (http://127.0.0.1:8000/jobs/)  | GET  | query all the job listing <topic>, returns JSON object represinting job listings information.  |
 | (http://127.0.0.1:8000/jobs/)  | GET  | query all the job listing <topic>, returns JSON object represinting job listings information.  |
 | /query/itemNumber/<itemNumber>  | GET  | query the book with the specified <itemNumber>, returns a JSON object represinting the book if the book. |
