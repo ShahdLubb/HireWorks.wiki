@@ -6,6 +6,6 @@ The project consists of several APIs that collectively form the Job Board Platfo
   
   | URI  | Method | Description |
 | ------------- | ------------- | ------------- |
-| (http://127.0.0.1:8000/jobs/)  | GET  | query all the books with the specified <topic>, returns JSON object represinting matching books information.  |
+| (http://127.0.0.1:8000/jobs/)  | GET  | query all the job listing <topic>, returns JSON object represinting job listings information.  |
 | /query/itemNumber/<itemNumber>  | GET  | query the book with the specified <itemNumber>, returns a JSON object represinting the book if the book. |
 | /update/<itemNumber>  | PATCH  | change quantity or price or both for the specified book, new quantity or new price or both should be sent through request body in JSON format.  |
