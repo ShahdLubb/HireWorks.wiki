@@ -12,3 +12,4 @@ The project consists of several APIs that collectively form the Job Board Platfo
 | (http://127.0.0.1:8000/jobs/salary/70000)  | GET  | query all the job listings where the salary equals Data 70000$ |
 | (http://127.0.0.1:8000/jobs/salary/50000/70000)  | GET  | query all the job listings where the salary is in range of 50000$-70000$ |
 | (http://127.0.0.1:8000/jobs/apply/)  | POST |   | apply for the job by submitting the resumes and cover letters |
+| /update/<itemNumber>  | PATCH  | change quantity or price or both for the specified book, new quantity or new price or both should be sent through request body in JSON format.  |
